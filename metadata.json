@@ -1,0 +1,6 @@
+{
+  "name": "حسابداری طلافروشی حاجی‌زاده",
+  "description": "نرم‌افزار جامع مدیریت و حسابداری طلافروشی حاجی‌زاده (Hajizadeh Gold Accounting)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

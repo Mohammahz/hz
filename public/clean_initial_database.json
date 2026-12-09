@@ -1,0 +1,183 @@
+{
+  "version": "2.5.0",
+  "exportedAt": "2026-03-01T00:00:00.000Z",
+  "store": "طلافروشی حاجی‌زاده",
+  "description": "پایگاه داده خام و صفر برای شروع کار رسمی طلافروشی (تمام جداول و فاکتورها خالی)",
+  "data": {
+    "rates": [
+      {
+        "id": "rate-1",
+        "assetType": "gold_18k",
+        "title": "طلای ۱۸ عیار (۷۵۰)",
+        "price": 19040000,
+        "changeAmount": 0,
+        "changePercent": 0,
+        "lastUpdated": "پایه اولیه",
+        "unit": "تومان / گرم",
+        "history": []
+      },
+      {
+        "id": "rate-2",
+        "assetType": "gold_melted",
+        "title": "مظنه طلا (مثقال)",
+        "price": 82475000,
+        "changeAmount": 0,
+        "changePercent": 0,
+        "lastUpdated": "پایه اولیه",
+        "unit": "تومان / مثقال",
+        "history": []
+      },
+      {
+        "id": "rate-3",
+        "assetType": "gold_24k",
+        "title": "طلای ۲۴ عیار (۹۹۹)",
+        "price": 25386000,
+        "changeAmount": 0,
+        "changePercent": 0,
+        "lastUpdated": "پایه اولیه",
+        "unit": "تومان / گرم",
+        "history": []
+      },
+      {
+        "id": "rate-4",
+        "assetType": "coin_emami",
+        "title": "سکه تمام بهار آزادی (امامی)",
+        "price": 182500000,
+        "changeAmount": 0,
+        "changePercent": 0,
+        "lastUpdated": "پایه اولیه",
+        "unit": "تومان / قطعه",
+        "history": []
+      },
+      {
+        "id": "rate-5",
+        "assetType": "coin_half",
+        "title": "نیم سکه بهار آزادی",
+        "price": 99500000,
+        "changeAmount": 0,
+        "changePercent": 0,
+        "lastUpdated": "پایه اولیه",
+        "unit": "تومان / قطعه",
+        "history": []
+      },
+      {
+        "id": "rate-6",
+        "assetType": "coin_quarter",
+        "title": "ربع سکه بهار آزادی",
+        "price": 54500000,
+        "changeAmount": 0,
+        "changePercent": 0,
+        "lastUpdated": "پایه اولیه",
+        "unit": "تومان / قطعه",
+        "history": []
+      },
+      {
+        "id": "rate-7",
+        "assetType": "coin_gerami",
+        "title": "سکه یک گرمی بانک مرکزی",
+        "price": 27200000,
+        "changeAmount": 0,
+        "changePercent": 0,
+        "lastUpdated": "پایه اولیه",
+        "unit": "تومان / قطعه",
+        "history": []
+      },
+      {
+        "id": "rate-8",
+        "assetType": "usd_cash",
+        "title": "دلار آمریکا (اسکناس)",
+        "price": 164000,
+        "changeAmount": 0,
+        "changePercent": 0,
+        "lastUpdated": "پایه اولیه",
+        "unit": "تومان",
+        "history": []
+      },
+      {
+        "id": "rate-9",
+        "assetType": "eur_cash",
+        "title": "یورو اروپا (اسکناس)",
+        "price": 178500,
+        "changeAmount": 0,
+        "changePercent": 0,
+        "lastUpdated": "پایه اولیه",
+        "unit": "تومان",
+        "history": []
+      },
+      {
+        "id": "rate-10",
+        "assetType": "aed_dirham",
+        "title": "درهم امارات (حواله/اسکناس)",
+        "price": 44800,
+        "changeAmount": 0,
+        "changePercent": 0,
+        "lastUpdated": "پایه اولیه",
+        "unit": "تومان",
+        "history": []
+      }
+    ],
+    "products": [],
+    "contacts": [],
+    "cashboxes": [
+      {
+        "id": "cashbox-main",
+        "title": "صندوق نقدینگی اصلی فروشگاه",
+        "balance": 0,
+        "operatorName": "مدیریت طلافروشی",
+        "isDefault": true
+      }
+    ],
+    "banks": [
+      {
+        "id": "bank-main",
+        "bankName": "بانک ملت",
+        "accountNumber": "0100000000000",
+        "shabaNumber": "IR000000000000000000000000",
+        "cardHolderName": "طلافروشی حاجی‌زاده",
+        "balance": 0,
+        "branch": "شعبه مرکزی بازار طلا",
+        "isDefault": true
+      }
+    ],
+    "posTerminals": [
+      {
+        "id": "pos-main",
+        "name": "کارتخوان اصلی فروشگاه (به‌پرداخت ملت)",
+        "bankAccountId": "bank-main",
+        "terminalNumber": "10000001",
+        "connectionType": "lan",
+        "status": "connected"
+      }
+    ],
+    "debts": [],
+    "checks": [],
+    "invoices": [],
+    "purchases": [],
+    "workshops": [],
+    "accountingDocs": [],
+    "auditLogs": [
+      {
+        "id": "log-init-clean",
+        "timestamp": "۱۴۰۴/۰۱/۰۱ ۰۰:۰۰:۰۰",
+        "user: "مدیریت طلافروشی",
+        "action": "راه‌اندازی صفر",
+        "entity": "سیستم",
+        "entityId": "SYS-CLEAN-INIT",
+        "details": "پایگاه داده خام و صفر طلافروشی حاجی‌زاده راه‌اندازی شد. آماده ثبت اولین فاکتورها، کالاها و معاملات."
+      }
+    ],
+    "settings": {
+      "storeName": "طلا و جواهر حاجی‌زاده",
+      "ownerName": "حاج علی حاجی‌زاده",
+      "tradeLicenseNumber": "۱۲۹۸۳۴/ص",
+      "nationalTaxId": "۱۰۱۰۰۳۹۲۸۱۷",
+      "phone": "۰۲۱-۵۵۶۲۳۳۴۴",
+      "address": "تهران، بازار بزرگ، پاساژ طلا و جواهر قائم، طبقه اول، پلاک ۱۱۴",
+      "invoiceFooterNote": "کالای خریداری‌شده با عیار استاندارد ۷۵۰ (۱۸ عیار) تضمین می‌گردد. اصل فاکتور جهت تعویض یا فروش مجدد الزامی است.",
+      "defaultProfitPercent": 7,
+      "defaultTaxPercent": 10,
+      "standardPurity": 750,
+      "scaleBaudRate": 9600
+    }
+  }
+}
